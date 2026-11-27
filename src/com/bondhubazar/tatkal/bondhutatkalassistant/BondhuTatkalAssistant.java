@@ -23,12 +23,15 @@ import com.google.appinventor.components.common.ComponentCategory;
 import com.google.appinventor.components.runtime.AndroidNonvisibleComponent;
 import com.google.appinventor.components.runtime.ComponentContainer;
 import com.google.appinventor.components.runtime.EventDispatcher;
+// Extension শনাক্ত করার মূল Annotation
+import com.google.appinventor.components.annotations.Extension;
 
 // Java List ও Map ব্যবহার করার জন্য
 import java.util.ArrayList;
 import java.util.HashMap;
 
-// Extension-এর ডিজাইন ও পরিচয়
+// Rush-কে জানানো হচ্ছে এটি একটি App Inventor Extension
+@Extension
 @DesignerComponent(
     version = 1,
     description = "Bondhu Tatkal Assistant - Passenger Manager with Local Storage",
@@ -36,10 +39,7 @@ import java.util.HashMap;
     nonVisible = true,
     iconName = "images/extension.png"
 )
-
-// এটি একটি Non-visible Extension
 @SimpleObject(external = true)
-
 public class BondhuTatkalAssistant
     extends AndroidNonvisibleComponent {
 
